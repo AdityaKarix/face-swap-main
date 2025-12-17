@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+requests
+numpy
+socaity-face2face
+python-multipart
